@@ -1,5 +1,5 @@
 """Конфигурация лабораторной работы № 3 (Вариант 05: Городская улица)."""
-
+"Давлатов Мансур МТ-202"
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
